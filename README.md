@@ -58,8 +58,8 @@
 <p align="center">
   <!-- TODO: replace the three placeholder links below with your real ones -->
   <a href="https://github.com/xyoucode">GitHub</a> &nbsp;/&nbsp;
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a> &nbsp;/&nbsp;
-  <a href="https://www.youtube.com/@YOUR-CHANNEL">Epsilon Math University</a> &nbsp;/&nbsp;
-  <a href="mailto:YOUR-EMAIL@example.com">Email</a>
+  <a href="">LinkedIn</a> &nbsp;/&nbsp;
+  
+  <a href="">Email</a>
 </p>
 
